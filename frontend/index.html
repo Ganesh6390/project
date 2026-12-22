@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traffic Analysis Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>🚦 Traffic Analysis System</h1>
+    <div class="row">
+      <input type="file" id="file" accept="video/*">
+      <button id="go">Upload &amp; Analyze</button>
+    </div>
+    <video id="video" controls muted hidden></video>
+    <p id="status"></p>
+    <img id="frame" alt="Processed frame" hidden>
+    <section id="panel" hidden>
+      <div id="live"></div>
+      <div id="summary"></div>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
